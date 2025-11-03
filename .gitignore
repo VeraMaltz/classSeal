@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+
+# env
+.env
+.env.*
+
+# OS
+.DS_Store
+
+# Next.js
+.next/
+out/
+.vercel/
+
+# Logs & coverage
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+coverage/
+
+# Hardhat / artifacts
+artifacts/
+cache/
