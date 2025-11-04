@@ -1,0 +1,29 @@
+### Sensitive environment files
+.env
+.env.*
+!.env.example
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+### Secrets & keys
+*.key
+*.pem
+*.p12
+*.pfx
+*.cer
+*.crt
+*.der
+*.keystore
+*.jks
+
+### Tokens & credentials
+*.secret
+*.secrets
+secret.*
+secrets.*
+*.credentials
+credentials.*
+
+
